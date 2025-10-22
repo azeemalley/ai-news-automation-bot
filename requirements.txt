@@ -1,0 +1,9 @@
+crewai
+python-dotenv
+requests
+openai
+google-generativeai
+slack-sdk
+google-api-python-client
+google-auth
+google-auth-oauthlib

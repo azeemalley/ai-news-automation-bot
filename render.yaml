@@ -1,0 +1,22 @@
+# render.yaml
+services:
+  - type: web
+    name: ai-news-bot
+    runtime: python
+    envVars:
+      - key: USE_LLM
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SERPER_API_KEY
+        sync: false
+      - key: SLACK_BOT_TOKEN
+        sync: false
+      - key: SLACK_CHANNEL_ID
+        sync: false
+      - key: SPREADSHEET_ID
+        sync: false
+      - key: GOOGLE_SHEETS_CREDENTIALS_JSON
+        sync: false
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
