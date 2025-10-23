@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/news_bot.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/news_bot",
+      "dest": "api/news_bot.py"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/news_bot",
+      "schedule": "0 4 * * *"
+    }
+  ]
+}
